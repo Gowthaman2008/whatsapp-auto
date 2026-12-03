@@ -1,0 +1,2 @@
+ALTER TABLE wa_bot_settings ADD COLUMN notify_phone TEXT NOT NULL DEFAULT '';
+ALTER TABLE wa_bot_chats ADD COLUMN notified INTEGER NOT NULL DEFAULT 0;

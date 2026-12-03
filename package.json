@@ -1,0 +1,24 @@
+{
+  "name": "pitchdesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/local.js",
+    "dev": "node --env-file-if-exists=.env server/local.js",
+    "build": "node scripts/build.mjs",
+    "package:site": "node scripts/package-site.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.95",
+    "esbuild": "0.25.12"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.1",
+    "qrcode": "^1.5.4"
+  }
+}

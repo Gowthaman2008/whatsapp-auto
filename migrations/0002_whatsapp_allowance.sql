@@ -1,0 +1,1 @@
+ALTER TABLE wa_sends ADD COLUMN dispatched_at INTEGER NOT NULL DEFAULT 0;

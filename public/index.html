@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#214c3e"><meta name="description" content="Review your business directory and prepare personalized WhatsApp pitches in PitchDesk.">
+  <title>PitchDesk · Lead workspace</title>
+  <link rel="icon" href="/media/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-400.woff2" crossorigin>
+  <link rel="stylesheet" href="/css/app.css"><link rel="stylesheet" href="/css/intake.css">
+</head>
+<body>
+  <header class="mast"><div class="mast-inner">
+    <a href="#workspace" class="brand" aria-label="PitchDesk workspace"><img src="/media/mark.svg" alt="">PitchDesk</a>
+    <nav class="top-tabs" aria-label="Workspace navigation">
+      <button class="nav-item active" data-action="workspace"><i data-icon="layout"></i>Workspace</button>
+      <button class="nav-item" data-action="instadm"><i data-icon="instagram"></i>Insta DM</button>
+      <button class="nav-item" data-action="queue"><i data-icon="layers"></i>Send queue</button>
+      <button class="nav-item" data-action="bot"><i data-icon="sparkle"></i>AI Bot</button>
+      <button class="nav-item" data-action="settings"><i data-icon="settings"></i>Settings</button>
+    </nav>
+    <div class="mast-right"><button class="demo-badge" data-action="walogin"><span></span><b>Connect WhatsApp</b></button><div class="mast-divider"></div><button class="profile" data-action="settings" aria-label="Pitch profile"><i data-icon="user"></i></button></div>
+  </div></header>
+  <main class="canvas" id="workspace">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy"><h1 id="hero-title">Lead workspace</h1><p>Turn business leads into personal WhatsApp pitches.</p>
+        <div class="hero-actions"><button class="btn primary" data-action="import"><i data-icon="upload"></i>Import PDF</button><button class="btn white" data-action="add"><i data-icon="plus"></i>Add lead</button></div>
+      </div>
+    </section>
+    <section id="metrics" class="metrics" aria-label="Workspace totals"></section>
+    <div class="desk">
+      <section class="directory panel" id="lead-directory" aria-labelledby="directory-title">
+        <div class="directory-tools"><div class="panel-heading"><h2 id="directory-title">Lead directory</h2><span class="count" id="lead-count">0</span><button id="filter-button" class="ic-btn push-right" title="Filter lead status" aria-label="Filter lead status" data-action="filter"><i data-icon="sliders"></i></button></div>
+          <label class="search-box"><i data-icon="search"></i><input id="search" type="search" placeholder="Search leads…" aria-label="Search leads"></label>
+          <div id="filter-area" hidden><label class="field">Status<select id="status-select"></select></label></div>
+        </div>
+        <div id="lead-list"></div><div class="directory-foot" id="page-controls"></div>
+      </section>
+      <section id="lead-detail" class="detail panel" aria-label="Selected lead"></section>
+    </div>
+    <footer class="app-foot"><span><img src="/media/mark.svg" alt="">PitchDesk</span><button class="text-btn" data-action="guide"><i data-icon="book"></i>Setup guide</button></footer>
+  </main>
+  <main class="canvas" id="bot-page" hidden></main>
+  <dialog id="dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="ic-btn" data-action="close" aria-label="Close dialog"><i data-icon="x"></i></button></div><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

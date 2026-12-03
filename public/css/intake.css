@@ -1,0 +1,86 @@
+.intake{--in-ink:#192b24;--in-dim:#626d66;--in-line:#dde4dd;--in-brand:#245742;--in-tint:#edf5ec;color:var(--in-ink);font:inherit;min-width:0}
+.intake *{box-sizing:border-box}
+.intake p,.intake h3,.intake pre,.intake dl{margin:0}
+.intake [hidden]{display:none!important}
+.intake button{cursor:pointer}
+.intake button:disabled{opacity:.52;cursor:default}
+.intake .intake-intro{color:var(--in-dim);line-height:1.56;margin-bottom:18px}
+.intake .intake-drop{border:1.5px dashed #a6b9aa;border-radius:14px;background:#f7faf6;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:var(--in-dim);font-size:.875rem;line-height:1.45;text-align:center;cursor:pointer}
+.intake .intake-drop:hover,.intake .intake-drop.over{background:var(--in-tint);border-color:var(--in-brand)}
+.intake .intake-drop strong{display:block;color:var(--in-ink);font-size:1rem;font-weight:650}
+.intake .intake-drop-icon,.intake .intake-file-icon{display:grid;place-items:center;background:#e4efe4;color:var(--in-brand);border-radius:10px;width:42px;height:42px;flex:none}
+.intake .intake-drop-icon{margin:0 0 5px}
+.intake .intake-file-icon{width:36px;height:40px}
+.intake .intake-fixture{display:flex;align-items:center;gap:12px;padding:15px 0 0}
+.intake .intake-fixture div{flex:1;min-width:0}
+.intake .intake-fixture strong,.intake .intake-fixture small,.intake .intake-drop small{display:block;overflow-wrap:anywhere}
+.intake .intake-fixture strong{font-size:.94rem}.intake .intake-fixture small,.intake .intake-drop small{color:var(--in-dim);font-size:.8rem;margin-top:2px}
+.intake .intake-tabs{display:flex;gap:4px;background:#f0f3ee;border:1px solid #e1e7df;border-radius:11px;padding:4px;margin-bottom:18px}
+.intake .intake-tabs button{font:inherit;font-size:.875rem;font-weight:550;display:flex;align-items:center;justify-content:center;gap:6px;flex:1;background:transparent;border:1px solid transparent;border-radius:7px;padding:8px 5px;color:#687368;line-height:1.4}
+.intake .intake-tabs button.active{color:var(--in-brand);background:white;border-color:#dce4da;box-shadow:0 1px 3px #244a3512}
+.intake .intake-extract{display:flex;align-items:end;gap:10px;margin-bottom:12px}
+.intake .intake-extract>.field{flex:1;min-width:0}
+.intake .intake-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 16px}
+.intake .intake-wide{grid-column:1/-1}
+.intake .intake-field{display:grid;gap:5px;margin:0;min-width:0;align-content:start}
+.intake .intake-field>span{font-size:.865rem;color:#3e4e42;font-weight:600}
+.intake .intake-field input,.intake .intake-field textarea{width:100%;border:1px solid #d6dfd7;border-radius:8px;font:inherit;font-size:.935rem;line-height:1.4;color:var(--in-ink);padding:9px 10px;background:white;min-height:40px}
+.intake .intake-field input::placeholder{color:#7e887e}
+.intake .intake-field textarea{resize:vertical}
+.intake :is(button,input,textarea,summary,.intake-drop):focus-visible{outline:2px solid var(--in-brand);outline-offset:2px}
+.intake .intake-drop.compact{padding:16px 12px;display:flex;flex-direction:row;justify-content:flex-start;gap:12px;text-align:left;margin-bottom:14px}
+.intake .intake-drop.compact .intake-drop-icon{margin:0}
+.intake .intake-notice,.intake .intake-extracted{font-size:.9rem;line-height:1.48;background:#faf6ec;border:1px solid #ece2cb;color:#725122;padding:10px 12px;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}
+.intake .intake-extracted{color:var(--in-ink);background:#f4f8f3;border-color:var(--in-line);margin:10px 0 16px}
+.intake .intake-extracted p{margin:5px 0 0}
+.intake .intake-confirm{display:flex;gap:9px;margin:16px 0 0;align-items:flex-start;color:var(--in-dim);font-size:.9rem;line-height:1.4}
+.intake input[type=checkbox]{width:16px;height:16px;flex:none;accent-color:var(--in-brand);margin:2px 0}
+.intake .intake-raw{font-size:.875rem;margin-top:10px}
+.intake .intake-raw summary{cursor:pointer;font-weight:600;color:#285c42}
+.intake .intake-raw pre{padding:9px 0;color:var(--in-dim);white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;max-height:185px;overflow-y:auto}
+.intake .intake-modal-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:9px;margin-top:20px;border-top:1px solid var(--in-line);padding-top:15px}
+.intake .intake-file-title{display:flex;align-items:center;gap:6px;min-width:0;color:var(--in-dim);font-size:.875rem;overflow-wrap:anywhere}
+.intake .intake-file-title svg{flex:none}
+.intake .intake-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0 9px}
+.intake .intake-metric{font:inherit;display:grid;gap:2px;text-align:left;padding:10px 14px;background:#fff;border:1px solid var(--in-line);border-radius:10px;color:var(--in-dim)}
+.intake .intake-metric.active{color:#28583e;background:var(--in-tint);border-color:#a2c0a9}
+.intake .intake-metric span{font-size:.825rem}.intake .intake-metric strong{font-size:1.4rem;line-height:1.15;color:var(--in-ink)}
+.intake .intake-count-note,.intake .intake-footer-note,.intake .intake-empty{font-size:.85rem;line-height:1.45;color:var(--in-dim)}
+.intake .intake-footer-note{text-align:right;margin:7px 0 0}
+.intake .intake-empty{padding:15px;text-align:center}
+.intake .intake-preview-list{margin:14px 0 0;border:1px solid var(--in-line);border-radius:10px;overflow:hidden}
+.intake .intake-preview-header,.intake .intake-row-line{display:grid;grid-template-columns:minmax(0,1fr) 90px 35px;align-items:center;gap:9px;padding:8px 12px}
+.intake .intake-preview-header{background:#f4f7f2;color:var(--in-dim);font-size:.8rem;font-weight:600}
+.intake .intake-row{border-top:1px solid var(--in-line)}
+.intake .intake-row-line{padding-block:11px;font-size:.9rem}
+.intake .intake-row-line label,.intake .intake-preview-header label{display:flex;align-items:center;gap:9px;min-width:0}
+.intake .intake-row-line label span{min-width:0}
+.intake .intake-row-line label strong,.intake .intake-row-line label small{display:block;overflow-wrap:anywhere}
+.intake .intake-row-line label strong{font-weight:600}
+.intake .intake-row-line label small{font-size:.75rem;color:var(--in-dim);margin-top:2px}
+.intake .intake-check{display:inline-flex;justify-self:start;border-radius:5px;padding:3px 6px;background:#eaf5ef;color:#316d4f;font-size:.75rem;font-weight:600;line-height:1.4}
+.intake .intake-check.duplicate{background:#f0f0f7;color:#555f91}
+.intake .intake-check.warning{background:#fff1d9;color:#86591c}
+.intake .intake-edit{appearance:none;background:none;border:0;font:inherit;font-size:.825rem;color:var(--in-brand);font-weight:600;padding:4px}
+.intake .intake-editor{background:#f6f8f4;padding:12px 14px 14px;border-top:1px solid #e6ebe2}.intake .intake-editor>.intake-count-note{margin:0 0 10px}
+.intake .intake-paging{display:flex;align-items:center;justify-content:space-between;margin:8px 2px;font-size:.8rem;color:var(--in-dim)}
+.intake .intake-paging div{display:flex;gap:7px}
+.intake .intake-evidence-heading{font-size:1.04rem;overflow-wrap:anywhere;margin-bottom:5px}
+.intake .intake-evidence-facts{display:grid;grid-template-columns:minmax(90px,28%) minmax(0,1fr);gap:8px 12px;margin:14px 0;font-size:.92rem;line-height:1.4}
+.intake .intake-evidence-facts dt{color:var(--in-dim);font-weight:550}.intake .intake-evidence-facts dd{margin:0;overflow-wrap:anywhere;white-space:pre-line}
+.intake .intake-source-img{display:block;max-width:100%;max-height:340px;object-fit:contain;margin:14px auto}
+.intake .intake-link{color:var(--in-brand);display:inline-block;margin-top:10px}
+@media(max-width:600px){
+ .intake .intake-grid{gap:12px}
+ .intake .intake-row-line,.intake .intake-preview-header{grid-template-columns:minmax(0,1fr) 68px 32px;padding-inline:8px;gap:4px}
+ .intake .intake-row-line label,.intake .intake-preview-header label{gap:5px}
+ .intake .intake-check{font-size:.72rem;padding:3px 4px}
+ .intake .intake-metric{padding:9px}.intake .intake-tabs button{font-size:.825rem}.intake .intake-tabs svg{display:none}
+ .intake .intake-file-icon{display:none}.intake .intake-field input,.intake .intake-field textarea{font-size:1rem}
+}
+@media(max-width:410px){
+ .intake .intake-grid{grid-template-columns:1fr}
+ .intake .intake-extract{display:grid}.intake .intake-extract button{justify-self:end}
+}
+
+.intake .intake-original,.intake .intake-map-link{margin:8px 0 14px}.intake .intake-map-link a{color:var(--in-brand);font-size:.875rem;font-weight:600}
